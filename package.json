@@ -1,0 +1,25 @@
+{
+  "name": "cron-explain",
+  "version": "1.0.0",
+  "description": "Explain a cron expression in plain English and show the next N run times — supports macros, names, steps — zero dependencies",
+  "bin": {
+    "cron-explain": "./bin/cron-explain.js"
+  },
+  "keywords": [
+    "cron",
+    "crontab",
+    "schedule",
+    "explain",
+    "next-run",
+    "cli",
+    "developer-tools",
+    "zero-dependencies"
+  ],
+  "author": "Rushabh Shah",
+  "license": "MIT",
+  "engines": { "node": ">=14" },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rushabh5000/cron-explain"
+  }
+}
