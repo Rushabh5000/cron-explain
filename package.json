@@ -1,9 +1,9 @@
 {
-  "name": "cron-explain",
+  "name": "@lowdep/cron-explain",
   "version": "1.0.0",
   "description": "Explain a cron expression in plain English and show the next N run times — supports macros, names, steps — zero dependencies",
   "bin": {
-    "cron-explain": "./bin/cron-explain.js"
+    "cron-explain": "bin/cron-explain.js"
   },
   "keywords": [
     "cron",
@@ -27,8 +27,18 @@
   "engines": {
     "node": ">=14"
   },
+  "files": [
+    "bin/"
+  ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/Rushabh5000/cron-explain"
+    "url": "git+https://github.com/Rushabh5000/cron-explain.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Rushabh5000/cron-explain/issues"
+  },
+  "homepage": "https://github.com/Rushabh5000/cron-explain#readme",
+  "publishConfig": {
+    "access": "public"
   }
 }
