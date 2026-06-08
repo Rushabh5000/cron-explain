@@ -13,11 +13,20 @@
     "next-run",
     "cli",
     "developer-tools",
-    "zero-dependencies"
+    "zero-dependencies",
+    "cron expression",
+    "explain cron",
+    "cron next run",
+    "cronstrue alternative",
+    "cron parser",
+    "human readable cron",
+    "zero dependencies"
   ],
   "author": "Rushabh Shah",
   "license": "MIT",
-  "engines": { "node": ">=14" },
+  "engines": {
+    "node": ">=14"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/Rushabh5000/cron-explain"

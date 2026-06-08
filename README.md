@@ -1,5 +1,8 @@
 # cron-explain
 
+![Zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen) ![Node](https://img.shields.io/badge/node-%3E%3D14-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
+
+
 Translate a cron expression into plain English **and** compute its next run times — all locally. Zero dependencies.
 
 `cronstrue` explains but is a library, not a CLI, and doesn't tell you *when* the job actually runs next. `cron-explain` does both in one command.
@@ -86,3 +89,19 @@ Cron has a well-known gotcha: when **both** the day-of-month and day-of-week fie
 ## License
 
 MIT
+
+---
+
+## Keywords
+
+`cron expression` · `explain cron` · `crontab` · `cron next run` · `cronstrue alternative` · `cron parser` · `human readable cron` · `schedule` · `zero dependencies` · `cli`
+
+---
+
+<div align="center">
+
+**Built to solve, shared to help — Rushabh Shah 🛠️✨**
+
+<sub>One of 40+ zero-dependency developer CLI tools — no <code>node_modules</code>, ever.</sub>
+
+</div>
